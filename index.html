@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaren Sullcapuma | Ingeniería de Sistemas & Full-Stack</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bg-ambient" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#hero" class="brand">
+                <span class="brand-badge">JS</span>
+                <span class="brand-copy">
+                    <strong>JAREN SULLCAPUMA</strong>
+                    <small data-i18n="brand_role">ING. DE SISTEMAS</small>
+                </span>
+            </a>
+
+            <nav class="nav-desktop">
+                <a href="#hero" class="active" data-i18n="nav_home">Inicio</a>
+                <a href="#projects" data-i18n="nav_projects">Proyectos</a>
+                <a href="#architecture" data-i18n="nav_architecture">Arquitectura</a>
+                <a href="#stack" data-i18n="nav_skills">Habilidades</a>
+                <a href="#experience" data-i18n="nav_experience">Experiencia</a>
+                <a href="#certifications" data-i18n="nav_certifications">Certificaciones</a>
+                <a href="#events" data-i18n="nav_events">Eventos</a>
+                <a href="#contact" data-i18n="nav_contact">Contacto</a>
+            </nav>
+
+            <div class="header-meta">
+                <span class="header-availability">
+                    <span class="status-dot"></span>
+                    <span data-i18n="header_status">Disponible para proyectos e innovación</span>
+                </span>
+                <span class="header-location">
+                    <i data-lucide="map-pin" class="icon-xs"></i>
+                    <span data-i18n="header_location">Lima, Perú</span>
+                </span>
+            </div>
+
+            <div class="header-actions">
+                <button id="lang-toggle" type="button" class="btn-icon-text" aria-label="Cambiar idioma a inglés"
+                    aria-pressed="false">
+                    <i data-lucide="globe" class="icon-sm accent"></i>
+                    <span id="lang-label">[ES/EN]</span>
+                </button>
+                <button id="cv-download" type="button" class="btn-cv" disabled
+                    title="El PDF estará disponible próximamente" data-i18n-title="cv_title">
+                    <i data-lucide="download" class="icon-sm"></i>
+                    <span data-i18n="cv_download">Descargar CV (PDF)</span>
+                </button>
+                <button id="mobile-menu-btn" type="button" class="btn-icon mobile-only" aria-label="Menú"
+                    data-i18n-aria-label="menu_label">
+                    <i data-lucide="menu" class="icon-md"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="nav-mobile hidden">
+            <a href="#hero" class="mobile-link" data-i18n="nav_home">Inicio</a>
+            <a href="#projects" class="mobile-link" data-i18n="nav_projects">Proyectos</a>
+            <a href="#architecture" class="mobile-link" data-i18n="nav_architecture">Arquitectura</a>
+            <a href="#stack" class="mobile-link" data-i18n="nav_skills">Habilidades</a>
+            <a href="#experience" class="mobile-link" data-i18n="nav_experience">Experiencia</a>
+            <a href="#certifications" class="mobile-link" data-i18n="nav_certifications">Certificaciones</a>
+            <a href="#events" class="mobile-link" data-i18n="nav_events">Eventos</a>
+            <a href="#contact" class="mobile-link" data-i18n="nav_contact">Contacto</a>
+        </div>
+    </header>
+
+    <main class="container page-main">
+
+        <section id="hero" class="hero-grid">
+            <div class="hero-copy">
+                <div class="badge-available">
+                    <span class="dot-pulse"></span>
+                    <span data-i18n="hero_badge">Sistemas & Desarrollo Full-Stack · UTP</span>
+                </div>
+
+                <h1>Jaren Sullcapuma</h1>
+                <p class="hero-role" data-i18n="hero_subtitle">
+                    Estudiante de Ingeniería de Sistemas | Full-Stack Developer & Automation
+                </p>
+                <p class="hero-desc" data-i18n="hero_desc">
+                    Diseño y construyo sistemas escalables, arquitecturas de datos distribuidas y automatizaciones para
+                    resolver problemas del mundo real.
+                </p>
+
+                <div class="hero-highlights">
+                    <span data-i18n="hero_chip_cycle">VIII Ciclo · UTP</span>
+                    <span data-i18n="hero_chip_delegate">Delegado de Clase</span>
+                    <span>Spring Boot & Python</span>
+                    <span data-i18n="hero_chip_data">Base de Datos Distribuida</span>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">
+                        <i data-lucide="globe-2" class="icon-sm"></i>
+                        <span data-i18n="hero_btn_projects">Ver Proyectos</span>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <i data-lucide="mail" class="icon-sm"></i>
+                        <span data-i18n="hero_btn_contact">Contacto</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="terminal-card profile-card">
+                <div class="terminal-bar">
+                    <span class="terminal-dots">
+                        <i class="dot-red"></i>
+                        <i class="dot-amber"></i>
+                        <i class="dot-green"></i>
+                    </span>
+                    <span>profile.config.json</span>
+                    <i data-lucide="terminal" class="icon-xs"></i>
+                </div>
+                <pre class="terminal-code">{
+  <span class="key">"developer"</span>: <span class="val">"Jaren Sullcapuma"</span>,
+  <span class="key">"role"</span>: <span class="val">"Full-Stack & Automation"</span>,
+  <span class="key">"stack"</span>: [
+    <span class="arr">"Spring Boot"</span>,
+    <span class="arr">"Python"</span>,
+    <span class="arr">"React"</span>,
+    <span class="arr">"Docker"</span>,
+    <span class="arr">"PostgreSQL"</span>
+  ],
+  <span class="key">"status"</span>: <span class="val">"Available"</span>
+}</pre>
+            </div>
+        </section>
+
+        <section id="architecture" class="fade-in-up section-split">
+            <div>
+                <p class="section-tag" data-i18n="architecture_tag">01 / Arquitectura</p>
+                <h2 data-i18n="architecture_title">Arquitectura de Sistemas</h2>
+            </div>
+            <div class="prose-stack">
+                <p data-i18n="architecture_paragraph_one">Diseño y construyo soluciones de software de extremo a extremo, desde APIs y lógica de negocio hasta interfaces web responsivas.</p>
+                <p data-i18n="architecture_paragraph_two">Experiencia académica con bases de datos distribuidas, fragmentación horizontal y control de transacciones concurrentes.</p>
+            </div>
+        </section>
+
+        <section id="stack" class="fade-in-up section-block">
+            <div>
+                <p class="section-tag" data-i18n="stack_tag">02 / Habilidades</p>
+                <h2 data-i18n="stack_title">Stack Técnico</h2>
+            </div>
+            <div id="stack-grid" class="stack-grid"></div>
+        </section>
+
+        <section id="certifications" class="fade-in-up section-block">
+            <div class="certifications-heading">
+                <div>
+                    <p class="section-tag" data-i18n="certifications_tag">03 / Certificaciones</p>
+                    <h2><span aria-hidden="true">🏆 </span><span data-i18n="certifications_title">Certificaciones</span><span aria-hidden="true"> 🏆</span></h2>
+                </div>
+                <a class="credly-profile-link"
+                    href="https://www.credly.com/users/jaren-john-sullcapuma-bustamante"
+                    target="_blank" rel="noopener noreferrer"
+                    data-i18n="credly_link_text"
+                    data-i18n-title="credly_profile_title"
+                    data-i18n-aria-label="credly_profile_title">
+                    Credenciales verificables en Credly <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="certifications-grid">
+                <a class="terminal-card certification-card"
+                    href="https://www.credly.com/badges/7dcc466b-f1d8-44dd-8160-7578fdfd97ca"
+                    target="_blank" rel="noopener noreferrer">
+                    <img class="certification-badge" src="assets/certifications/intro-to-cybersecurity.png"
+                        alt="Verified Cisco Networking Academy badge: Introduction to Cybersecurity">
+                    <h3>Introduction to Cybersecurity</h3>
+                    <p class="certification-meta" data-i18n="certification_issuer">Cisco Networking Academy</p>
+                </a>
+                <a class="terminal-card certification-card"
+                    href="https://www.credly.com/badges/98c4a601-13dc-4cd7-a000-cad0de708647"
+                    target="_blank" rel="noopener noreferrer">
+                    <img class="certification-badge" src="assets/certifications/network-defense.png"
+                        alt="Verified Cisco Networking Academy badge: Network Defense">
+                    <h3>Network Defense</h3>
+                    <p class="certification-meta" data-i18n="certification_issuer">Cisco Networking Academy</p>
+                </a>
+                <a class="terminal-card certification-card"
+                    href="https://www.credly.com/badges/5954478c-7e6e-43fa-8683-3ce8dda6e5df"
+                    target="_blank" rel="noopener noreferrer">
+                    <img class="certification-badge" src="assets/certifications/endpoint-security.png"
+                        alt="Verified Cisco Networking Academy badge: Endpoint Security">
+                    <h3>Endpoint Security</h3>
+                    <p class="certification-meta" data-i18n="certification_issuer">Cisco Networking Academy</p>
+                </a>
+            </div>
+        </section>
+
+        <section id="events" class="fade-in-up section-block">
+            <div>
+                <p class="section-tag" data-i18n="events_tag">04 / Participación</p>
+                <h2 data-i18n="events_title">Conferencias y eventos</h2>
+            </div>
+            <div class="events-grid">
+                <a class="terminal-card event-card"
+                    href="assets/certifications/Certificado-curso-hacking-etico.pdf"
+                    target="_blank" rel="noopener noreferrer"
+                    data-i18n-aria-label="event_certificate_title"
+                    data-i18n-title="event_certificate_title">
+                    <div class="event-certificate-cover" aria-hidden="true">
+                        <span class="event-provider">BIG <strong>school</strong></span>
+                        <i data-lucide="shield-check" class="event-cover-icon"></i>
+                        <span class="event-cover-label" data-i18n="event_certificate">Certificado de asistencia</span>
+                    </div>
+                    <div class="event-card-content">
+                        <p class="section-tag" data-i18n="event_context">Jornadas sobre Hacking Ético</p>
+                        <h3 data-i18n="event_title">Curso de Hacking Ético: De 0 a Hacker Aplicaciones</h3>
+                        <div class="event-card-meta">
+                            <span data-i18n="event_date">10 de noviembre de 2026</span>
+                            <span data-i18n="event_duration">6 horas</span>
+                        </div>
+                        <span class="event-open-link">
+                            <span data-i18n="event_open_certificate">Ver certificado</span>
+                            <span aria-hidden="true">↗</span>
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="projects" class="fade-in-up section-block">
+            <div class="section-head-row">
+                <div>
+                    <p class="section-tag" data-i18n="projects_tag">03 / Producción</p>
+                    <h2 data-i18n="projects_title">Proyectos Destacados</h2>
+                </div>
+                <div id="project-filters" class="filter-group">
+                    <button data-filter="all" class="filter-btn active" data-i18n="filter_all">Todos</button>
+                    <button data-filter="fullstack" class="filter-btn" data-i18n="filter_fullstack">Full-Stack</button>
+                    <button data-filter="databases" class="filter-btn" data-i18n="filter_databases">Bases de Datos</button>
+                    <button data-filter="frontend" class="filter-btn" data-i18n="filter_frontend">Frontend</button>
+                </div>
+                <div class="projects-view-actions">
+                    <button id="show-all-projects" type="button" class="projects-view-toggle"
+                        data-i18n="show_all_projects">Ver todos</button>
+                    <button id="show-featured-projects" type="button" class="projects-view-toggle hidden"
+                    data-i18n="show_featured_projects">Mostrar destacados</button>
+                </div>
+            </div>
+            <div id="projects-layout" class="projects-layout">
+                <div id="projects-grid" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <div class="experience-contact-grid">
+            <section id="experience" class="fade-in-up section-block">
+                <div>
+                    <p class="section-tag" data-i18n="experience_tag">04 / Trayectoria</p>
+                    <h2 data-i18n="experience_title">Experiencia & Liderazgo</h2>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-card">
+                        <span class="timeline-dot dot-blue"></span>
+                        <div class="timeline-head">
+                            <h3 data-i18n="experience_one_title">Delegado de Clase</h3>
+                            <span class="pill-blue" data-i18n="experience_one_label">UTP · Académico</span>
+                        </div>
+                        <p data-i18n="experience_one_description">Coordinación entre docentes y estudiantes, gestión de incidencias y liderazgo de equipos.</p>
+                    </article>
+
+                    <article class="timeline-card">
+                        <span class="timeline-dot dot-green"></span>
+                        <div class="timeline-head">
+                            <h3 data-i18n="experience_two_title">Asesor de Ventas & Capacitador</h3>
+                            <span class="pill-green" data-i18n="experience_two_label">Coolbox</span>
+                        </div>
+                        <p data-i18n="experience_two_description">Asesoría tecnológica, trabajo bajo metas comerciales y capacitación a nuevo personal.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="fade-in-up contact-box">
+                <div class="contact-heading">
+                    <p class="section-tag" data-i18n="contact_tag">CONTACTO</p>
+                    <h2 data-i18n="contact_title">Contacto</h2>
+                    <p class="muted" data-i18n="contact_description">Disponible para prácticas de Ingeniería de Sistemas y proyectos web freelance.</p>
+                </div>
+                <div class="contact-methods">
+                    <a class="contact-method-card" href="https://wa.me/51921420955"
+                        target="_blank" rel="noopener noreferrer"
+                        data-i18n-aria-label="whatsapp_title" data-i18n-title="whatsapp_title">
+                        <i data-lucide="message-circle" class="icon-md whatsapp-icon"></i>
+                        <span>
+                            <strong>WhatsApp</strong>
+                            <small data-i18n="whatsapp_contact_label">Escríbeme por WhatsApp</small>
+                        </span>
+                    </a>
+                    <a href="mailto:jaren.sullcapuma@ejemplo.com" class="contact-method-card">
+                        <i data-lucide="mail" class="icon-md accent"></i>
+                        <span>
+                            <strong data-i18n="email_label">Correo electrónico</strong>
+                            <small>jaren.sullcapuma@ejemplo.com</small>
+                        </span>
+                    </a>
+                    <a href="https://github.com/JarenSullcapumaB" target="_blank" rel="noopener noreferrer"
+                        class="contact-method-card">
+                        <span class="social-mark">GH</span>
+                        <span>
+                            <strong>GitHub</strong>
+                            <small data-i18n="github_label">Ver repositorios</small>
+                        </span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jaren-sullcapuma-761888304/" target="_blank"
+                        rel="noopener noreferrer" class="contact-method-card">
+                        <span class="social-mark">in</span>
+                        <span>
+                            <strong>LinkedIn</strong>
+                            <small data-i18n="linkedin_label">Perfil profesional</small>
+                        </span>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p data-i18n="footer_copyright">© 2026 Jaren Sullcapuma. Todos los derechos reservados.</p>
+            <p class="mono" data-i18n="footer_signature">Diseñado y desarrollado por Jaren Sullcapuma</p>
+            <div class="footer-socials">
+                <a href="https://github.com/JarenSullcapumaB" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><span class="social-mark">GH</span></a>
+                <a href="https://www.linkedin.com/in/jaren-sullcapuma-761888304/" target="_blank"
+                    rel="noopener noreferrer" aria-label="LinkedIn"><span class="social-mark">in</span></a>
+                <a href="mailto:jaren.sullcapuma@ejemplo.com" aria-label="Email">
+                    <i data-lucide="mail" class="icon-sm"></i>
+                </a>
+                <a href="https://wa.me/51921420955" target="_blank" rel="noopener noreferrer"
+                    data-i18n-aria-label="whatsapp_title" data-i18n-title="whatsapp_title">
+                    <i data-lucide="message-circle" class="icon-sm"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true"
+        aria-labelledby="modal-title">
+        <div class="modal-card"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
